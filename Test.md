@@ -120,7 +120,7 @@ During the development and testing process, the following tools were used:
 
 During the testing process, several critical errors were identified and resolved:
 
-## 1. Namespace Error (Class not found)
+ 1. Namespace Error (Class not found)
 
 The system failed when executing tests due to incorrect configurations in Laravel factories.
 
@@ -130,7 +130,7 @@ The ``Country`` model was correctly linked with ``UserFactory``, and relationshi
 
 ---
 
-## 2. SQLite and MySQL Incompatibility
+ 2. SQLite and MySQL Incompatibility
 
 Tests used in-memory SQLite, but some commands were exclusive to MySQL (such as ``DELETE JOIN`` or ``ALTER TABLE ... ENUM``).
 
@@ -142,7 +142,7 @@ to execute specific instructions only in the appropriate environment.
 
 ---
 
-## 3. HTTP Response Code Error (200 vs 201)
+ 3. HTTP Response Code Error (200 vs 201)
 
 Tests expected a ``201 Created`` response, but the backend returned ``200 OK``.
 

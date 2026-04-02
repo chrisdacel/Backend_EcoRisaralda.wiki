@@ -8,7 +8,7 @@
 
 
 
-## **1. General Description**
+## 1. General Description
 
 The system is a web-based platform for the management and visualization of tourist sites.  
 It enables interaction between three types of users: Administrator, Operator, and Tourist, each with specific permissions and functionalities.
@@ -17,7 +17,7 @@ Access to the system is performed through authentication using a username and pa
 
 ---
 
-## **2. System Access**
+## 2. System Access
 
 ### Registration
 

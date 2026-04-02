@@ -1,4 +1,4 @@
-## Contributions
+
 
 We appreciate contributions to this project! If you would like to collaborate, please follow these guidelines:
 

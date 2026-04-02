@@ -46,8 +46,8 @@ Requests to the server must be sent in JSON format:
   "email": "juan@email.com",
   "password": "123456"
 }
-
-Asynchronous Messages
+```
+## Asynchronous Messages
 
 Currently, the API operates under a synchronous model based on HTTP requests (Request-Response).
 
@@ -62,7 +62,7 @@ However, Laravel allows the future implementation of:
 
 This would facilitate a more scalable and decoupled architecture.
 
-Service Contracts
+## Service Contracts
 
 The contract between the frontend and backend is defined by:
 

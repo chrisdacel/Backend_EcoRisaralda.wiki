@@ -4,7 +4,11 @@ To validate the system functionality, automated tests can be executed for both t
 
 **Frontend (React)**
 
+``npm test``
+
 **Backend (Laravel)**
+
+``php artisan test``
 
 These commands execute the unit, component, and integration tests defined in the system.
 

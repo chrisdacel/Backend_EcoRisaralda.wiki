@@ -1,6 +1,6 @@
 # API Communications
 
-### General Description
+General Description
 
 The system API is developed under a REST architecture using the Laravel framework. Its purpose is to enable communication between the frontend and backend through data exchange in JSON format over the HTTP protocol.
 

@@ -128,7 +128,7 @@ The system failed when executing tests due to incorrect configurations in Larave
 
 The ``Country`` model was correctly linked with ``UserFactory``, and relationships were adjusted using ``HasFactory``.
 
----
+
 
  2. SQLite and MySQL Incompatibility
 
@@ -140,7 +140,7 @@ Conditional validations were implemented:
 
 to execute specific instructions only in the appropriate environment.
 
----
+
 
  3. HTTP Response Code Error (200 vs 201)
 
@@ -150,7 +150,7 @@ Tests expected a ``201 Created`` response, but the backend returned ``200 OK``.
 
 Tests were adjusted to accept the ``200`` response code, aligning with the real system logic without affecting functionality.
 
----
+
 
 ## Results
 

@@ -1,8 +1,9 @@
 # User Manual
 
 This manual is intended for end users of the system, where it explains how to register, log in, and use the main functionalities.
+[User Manual Conexión EcoRisaralda.pdf](https://github.com/user-attachments/files/26471198/Manual.de.usuario.Conexion.EcoRisaralda.pdf)
 
-[User Manual Conexion EcoRisaralda.pdf](https://github.com/user-attachments/files/26249193/Manual.de.Usuario.Conexion.EcoRisaralda.pdf)
+
 
 # Technical Manual
 

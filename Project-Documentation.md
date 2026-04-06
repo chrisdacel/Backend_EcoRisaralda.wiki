@@ -8,5 +8,4 @@ This manual is intended for end users of the system, where it explains how to re
 # Technical Manual
 
 This document contains the system architecture, technologies used, code structure, database, and required configurations.
-
-[Technical Manual Conexion EcoRisaralda.pdf](https://github.com/user-attachments/files/26249848/Manual.Tecnico.Conexion-EcoRisaralda.pdf)
+[Technical Manual Conexión EcoRisaralda.pdf](https://github.com/user-attachments/files/26499721/Manual.Tecnico.Conexion.EcoRisaralda.pdf)

@@ -109,3 +109,47 @@
 | Estimable   | Estimated moderately high effort due to implementing a search system from scratch, both on mobile and desktop |
 | Small       | Small enough to be completed within a sprint |
 | Testable    | Must be tested and is easily testable     |
+
+## HU005
+
+| element             | description                                                                                                              |
+|------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| Geolocalization of sities | As a user, I want to be able to visualize ecotourism sites on an interactive map to locate their exact position and plan my visit.          |                |-----------------------|------------------------------------------------------------------------------------------------------------------------------|
+|                       |- As a user, I want each ecotourism site to have its own map with details such as coordinates and names                         |
+|                       |- As a user I want maps to adjust to screen size                                             |
+|**Aceptante criteria**|- As a user I want maps to be easily viewable from any device                                           |
+|                       |- As a user I want maps to be large and interactive with wide navigation space                                                                                                                                            |                                           |                                                                                                                            
+|**Detailed information prototype of Ecotourism sites**| <img width="900" height="484" alt="Captura de pantalla 2026-03-19 080846" src="https://github.com/user-attachments/assets/07b929a0-62c7-4770-9e4d-5c4f52d222f9" />   **Figure 5. High-fidelity prototype of the site collection module with the interactive map section..                  |   
+
+| Criteria   | Reviview  |
+|-------------|----------------------------------------------------------------|
+| Independent | Does not depend on other page functionalities to be displayed in the ecotourism site|
+| Negotiable    |It is well defined, but there is the possibility of specific negotiable adjustments |
+| Valuable      |It has the value of allowing a tourist to see the location of the places they want to visit    |
+| Estimable    |It has the value of allowing a tourist to see the location of the places they want to visit|
+| Small      | Small enough to be carried out in one sprint |
+| Testable    |Must be subject to testing, being easily testable     |
+
+
+## HU006
+
+| element             | description                                                                                                              |
+|------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| Ecotourism site detail | As a user, I want to visualize detailed information of an ecotourism site (location, climate, characteristics, fauna and flora, infrastructure and recommendations) to better know the place and plan my visit.         |                |-----------------------|------------------------------------------------------------------------------------------------------------------------------|
+|                       |- The user must be able to access a detailed view of each ecotourism site.|
+|                       |- The system must display information such as location, climate, characteristics, fauna and flora, infrastructure and recommendations.                                         |
+|**Aceptante criteria**|- The information must be organized clearly and easy to understand.                                           |
+|                       |- The view must include representative images of the site. navigation space    
+|                       | - The interface must be adaptable to mobile and desktop devices.
+|                       | - The user must be able to visualize the site location through an integrated map.                                                                                                                                    |                                           |                                                                                                                            
+|**Detailed information prototype of Ecotourism sites**| <img width="805" height="800" alt="Captura de pantalla 2026-03-19 081401" src="https://github.com/user-attachments/assets/766b2743-2aeb-4745-822c-3e0b6ddceaf0" /> <img width="800" height="825" alt="Captura de pantalla 2026-03-19 082958" src="https://github.com/user-attachments/assets/94fad95b-7ba7-471e-b364-5c6490f8b7ee" /> <img width="800" height="419" alt="Captura de pantalla 2026-03-19 083229" src="https://github.com/user-attachments/assets/4c0f6d9e-b273-431e-87e4-53b39b981a85" /> Figure 6. High-fidelity prototype of the tourist site information module.                  |   
+
+| Criteria   | Reviview  |
+|-------------|----------------------------------------------------------------|
+| Independent | It is independent because it does not depend on other functionalities or modules of the page to work|
+| Negotiable    |There is possibility of adjustments regarding the content of the information. |
+| Valuable      |It has the value of allowing a tourist to visualize and better understand the ecotourism site of interest.    |
+| Estimable    | A moderate effort is estimated in the implementation of the web page.|
+| Small      | Can be carried out in one sprint |
+| Testable    |Must be subject to testing, being easily testable     |
+

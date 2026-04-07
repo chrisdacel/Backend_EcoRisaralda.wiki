@@ -1,9 +1,9 @@
 # General Diagrams
 ## Context model
-<img width="485" height="445" alt="Captura de pantalla 2026-04-06 031052" src="https://github.com/user-attachments/assets/78cf81d4-6289-4047-9cdc-1d5562695c67" />
+<img width="700" alt="Captura de pantalla 2026-04-06 031052" src="https://github.com/user-attachments/assets/78cf81d4-6289-4047-9cdc-1d5562695c67" />
 
 ## Functional diagram
-![Modelo de despliegue](https://github.com/chrisdacel/Proyecto_Formativo_ADSO3002085/blob/wiki_image/Modelo%20de%20despiegue.jpg?raw=true)
+![Diagrma funcional](https://github.com/user-attachments/assets/e521acce-6a5f-428b-bfa2-2f9fe0372444)
 
 
 ## Component model

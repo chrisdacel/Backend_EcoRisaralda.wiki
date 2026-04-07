@@ -1,10 +1,10 @@
 # Development Team
 
-| Name                     | WhatsApp      | Role                      |
-|--------------------------|---------------|---------------------------|
-| Cristian Monsalve        | 3146355214    | Backend Developer         |
-| Cristian Acevedo         | 3502502052    | Frontend Developer        |
-| Jackeline Giraldo Gaviria| 3018164826    | Frontend Developer        |
+| Name                     | Role                      |
+|--------------------------|---------------------------|
+| Cristian Monsalve        | Backend Developer         |
+| Cristian Acevedo         | Frontend Developer        |
+| Jackeline Giraldo Gaviria| Frontend Developer        |
 
 
 # Project Licenses

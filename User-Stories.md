@@ -28,8 +28,10 @@
 |                       |- The user must be able to access site information, search bar, and content filtering without needing to register.                                                                                                                                           |
 |                       |- The registered user must be able to save their selected ecotourism sites.                                            |
 |                       |- The registered user must have the option to choose their preferences so the system can recommend ecotourism sites according to their interests.                                                                                                                              |
-|**Detailed Ecotourism Site Information Prototype**| <img width="100%" alt="Screenshot" src="https://github.com/user-attachments/assets/7ddb9d1e-d7dc-4b6f-9587-025e1d499438" />    **Figure 1.** High-fidelity prototype of the user registration module.  |                                                      | Responsible           | Cristian Acevedo/Cristian Monsalve                                          |                                
+|**Detailed Ecotourism Site Information Prototype**| <img width="100%" alt="Screenshot" src="https://github.com/user-attachments/assets/7ddb9d1e-d7dc-4b6f-9587-025e1d499438" />    **Figure 1.** High-fidelity prototype of the user registration module.  |
+| Responsible           | Cristian Acevedo / Cristian Monsalve |
 
+                                                 
 | Criteria    | Review                                                      |
 |-------------|----------------------------------------------------------------|
 | Independent | Registration is independent from other system functionalities |
@@ -50,6 +52,7 @@
 |                       |- As a user, I want to be able to save my preferred ecotourism sites.                                                                                                                                           |
 |                       |- The registered user must have access to an algorithm that helps decide a destination based on their preferences.                                             |                                                                                                                            |
 |**Detailed Ecotourism Site Information Prototype**| <img width="100%" alt="Screenshot" src="https://github.com/user-attachments/assets/b0762ad9-f135-4c4d-9b8e-8df74f71c1b4" /> <img width="100%" alt="Screenshot" src="https://github.com/user-attachments/assets/f559a23e-e052-402c-91fd-1cfc390750eb" />      **Figure 2.** High-fidelity prototype of the site collection module.|
+| Responsible |  Cristian Acevedo/Cristian Monsalve |
 
 
 | Criteria    | Review  |
@@ -75,6 +78,7 @@
 |Dependencies                                     | A database with ecotourism site categories to filter content |
 |                                                 | User authentication system |
 |                                                 | Preference-based recommendation logic |
+| Responsible |  Cristian Acevedo/Cristian Monsalve |
 
 
 | Criteria    | Review  |
@@ -97,6 +101,7 @@
 |                       |- As a user, I want the search bar to display suggestions of ecotourism sites based on the letters I type.                                                                                                                                     |                                                                                                                                                                                
 |**Detailed Ecotourism Site Information Prototype**| <img width="100%" alt="Captura de pantalla 2026-04-06 221325" src="https://github.com/user-attachments/assets/9d64f633-64a7-4b6c-9faa-1fa8f68070e7" /> **Figure 4.** High-fidelity prototype of the site collection module with search functionality.                            |          
 |Dependencies                                     | A database with ecotourism site information to perform content search              |
+| Responsible |  Cristian Acevedo/Cristian Monsalve |
 
 
 
@@ -119,6 +124,7 @@
 |**Aceptante criteria**|- As a user I want maps to be easily viewable from any device                                           |
 |                       |- As a user I want maps to be large and interactive with wide navigation space                                                                                                                                            |                                           |                                                                                                                            
 |**Detailed information prototype of Ecotourism sites**| <img width="100%" alt="Captura de pantalla 2026-03-19 080846" src="https://github.com/user-attachments/assets/07b929a0-62c7-4770-9e4d-5c4f52d222f9" />   **Figure 5. High-fidelity prototype of the site collection module with the interactive map section..                  |   
+| Responsible |  Cristian Acevedo/Cristian Monsalve |
 
 | Criteria   | Reviview  |
 |-------------|----------------------------------------------------------------|
@@ -141,7 +147,8 @@
 | | - The view must include representative images of the site. |
 | | - The interface must be adaptable to mobile and desktop devices. |
 | | - The user must be able to visualize the site location through an integrated map. ||                                                                                                                            
-| **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="Captura de pantalla 2026-04-06 223357" src="https://github.com/user-attachments/assets/47ce870c-802d-4837-9d2f-cf68d0557be9" /> <img width="100%" alt="Captura de pantalla 2026-04-06 223622" src="https://github.com/user-attachments/assets/5c1c17fc-b571-451b-9044-2f6c9c9b5077" /> <img width="100%" alt="Captura de pantalla 2026-04-06 223638" src="https://github.com/user-attachments/assets/1369230d-4ed1-4d1b-9017-86b1af539e94" /> <img width="100%" alt="Captura de pantalla 2026-04-06 223651" src="https://github.com/user-attachments/assets/d7f2525a-4b89-4d9d-82a6-bd7efd14c704" /> **Figure 6.** High-fidelity prototype of the tourist site information module.  [View prototype](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=86-688&t=LVGxqDDlAzeSxnVG-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182)  |          
+| **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="Captura de pantalla 2026-04-06 223357" src="https://github.com/user-attachments/assets/47ce870c-802d-4837-9d2f-cf68d0557be9" /> <img width="100%" alt="Captura de pantalla 2026-04-06 223622" src="https://github.com/user-attachments/assets/5c1c17fc-b571-451b-9044-2f6c9c9b5077" /> <img width="100%" alt="Captura de pantalla 2026-04-06 223638" src="https://github.com/user-attachments/assets/1369230d-4ed1-4d1b-9017-86b1af539e94" /> <img width="100%" alt="Captura de pantalla 2026-04-06 223651" src="https://github.com/user-attachments/assets/d7f2525a-4b89-4d9d-82a6-bd7efd14c704" /> **Figure 6.** High-fidelity prototype of the tourist site information module.  |     
+| Responsible |  Cristian Acevedo/Cristian Monsalve |     
 
 | Criteria    | Review  |
 |-------------|----------------------------------------------------------------|
@@ -161,7 +168,8 @@
 | **Acceptance Criteria**|- As a user I want to be able to write reviews with a minimum of 50 characters                                   |
 |                       |- As a user I want the reviews and ratings to be visible and adaptable to any device                                            |
 |                       |- As a user I want to be able to rate each ecotourism site from 1 to 5 stars   |                                                                                                                                          |                      
-| **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/431af670-0f3c-4492-ae64-fe72bd3b0886" />  **Figure 7.** High-fidelity prototype of the tourist site information module - comments and ratings section.  [View prototype](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=86-688&t=LVGxqDDlAzeSxnVG-1&scaling=contain&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182)|
+| **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/431af670-0f3c-4492-ae64-fe72bd3b0886" />  **Figure 7.** High-fidelity prototype of the tourist site information module - comments and ratings section. |
+| Responsible |  Cristian Acevedo/Cristian Monsalve |
 
 
 | Criteria    | Review  |
@@ -183,7 +191,8 @@
 | **Acceptance Criteria**|- As a user, I want to be able to save my favorite sites as long as I am registered in the system|
 |                            |- As a user I want the saved sites to be displayed responsively according to the screen size          |
 |                            |- As a user I want to be able to select the sites I want to save through an interactive button |                                                                                                                                          |                      
-| **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/a710a6fd-bbfd-4fdb-b1dd-10c7180ab020" /> **Figure 8.** High-fidelity prototype of the favorites module of tourist sites. [View prototype](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=177-101&t=EWAa1BaimCCRmE1B-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182) |
+| **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/a710a6fd-bbfd-4fdb-b1dd-10c7180ab020" /> **Figure 8.** High-fidelity prototype of the favorites module of tourist sites.  |
+| Responsible |  Cristian Acevedo/Cristian Monsalve |
 
 | Criteria    | Review  |
 |-------------|----------------------------------------------------------------|
@@ -205,7 +214,8 @@
 |                            | - The operator must be able to edit the information of their registered sites. |
 |                            | - The operator can only manage the sites that belong to them. |
 |                            | - Access to this functionality must be restricted to users with the operator role. ||                      
-| **Detailed Ecotourism Site Information Prototype** | <img width="799" height="830" alt="Screenshot" src="https://github.com/user-attachments/assets/3caa2f0e-bdd5-4006-8943-61d6dff8b8d3" /> <img width="799" height="809" alt="image" src="https://github.com/user-attachments/assets/3b386791-cae6-45fc-86d5-70023d078f6e" /> <img width="799" height="295" alt="Screenshot" src="https://github.com/user-attachments/assets/032d2bbc-1b2d-4123-9043-aa6f4c9d6356" />  **Figure 9.** High-fidelity prototype of the ecotourism site registration module.  [View prototype](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=211-559&t=Lr5YMeROpy20edww-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182)|
+| **Detailed Ecotourism Site Information Prototype** | <img width="799" height="830" alt="Screenshot" src="https://github.com/user-attachments/assets/3caa2f0e-bdd5-4006-8943-61d6dff8b8d3" /> <img width="799" height="809" alt="image" src="https://github.com/user-attachments/assets/3b386791-cae6-45fc-86d5-70023d078f6e" /> <img width="799" height="295" alt="Screenshot" src="https://github.com/user-attachments/assets/032d2bbc-1b2d-4123-9043-aa6f4c9d6356" />  **Figure 9.** High-fidelity prototype of the ecotourism site registration module. |
+| Responsible |  Cristian Acevedo/Cristian Monsalve |
 
 | Criteria    | Review  |
 |-------------|----------------------------------------------------------------|
@@ -225,7 +235,8 @@
 | **Acceptance Criteria**|- As an operator I want the registration page to be adaptable to any device size|
 |                            |- As an operator, I want published events and activities to be visible in the personalized notifications section for users.|
 |                            |- As an operator, I want to publish at least the event name, ecotourism site name, schedule, contact and location where the event will take place. |                                                                                                                                          |                      
-| **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/996bb915-3785-4ae0-892a-449cdaa3f479" />  **Figure 10.** High-fidelity prototype of the event creation module. [View prototype](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=275-274&t=wdPqNomuulCmnjHl-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182) |
+| **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/996bb915-3785-4ae0-892a-449cdaa3f479" />  **Figure 10.** High-fidelity prototype of the event creation module.  |
+| Responsible |  Cristian Acevedo/Cristian Monsalve |
 
 | Criteria    | Review  |
 |-------------|----------------------------------------------------------------|
@@ -245,7 +256,8 @@
 | **Acceptance Criteria**|- As a user I want notifications to match my preferences, previously evaluated through system functions.|
 |                            |- As a user I want personalized notifications to be ordered by priority in the section where they are stored.|
 |                            |- As a user I want the option to mute or stop receiving notifications that are not of my interest.|                                                                                                                                         
-| **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/57b58875-9119-403c-8bfb-b04533c52bdc" />**Figure 11.** High-fidelity prototype of the notifications module. [View prototype](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=199-7&t=jJJ4gdFVzIeE5Qn6-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182) |
+| **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/57b58875-9119-403c-8bfb-b04533c52bdc" />**Figure 11.** High-fidelity prototype of the notifications module.  |
+| Responsible |  Cristian Monsalve / Jackeline Giraldo |
 
 | Criteria    | Review  |
 |-------------|----------------------------------------------------------------|
@@ -265,7 +277,8 @@
 | **Acceptance Criteria**|- As a user I want both the website and the mobile app to be sufficiently optimized so that compatibility matches the device being used.|
 |                            |- As a user I want there to be no functionality restrictions between devices.|
 |                            |- As a user I want information and data to be reflected both on the website and the mobile application.|                                                                                                                                         
-| **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/fb4aabb5-11b1-472c-95ad-ff755093b436" /> **Figure 12.** High-fidelity prototype of the responsive home module. |
+| **Detailed Ecotourism Site Information Prototype** |  <img width="434" height="823" alt="image" src="https://github.com/user-attachments/assets/fb4aabb5-11b1-472c-95ad-ff755093b436" /> **Figure 12.** High-fidelity prototype of the responsive home module. |
+| Responsible |  Cristian Monsalve / Jackeline Giraldo |
 
 | Criteria    | Review  |
 |-------------|----------------------------------------------------------------|
@@ -288,10 +301,11 @@
 |                            | - The information must be displayed clearly in the statistics panel. |
 |                            | - The data must correspond only to the authenticated operator’s sites. |
 |                            | - The interface must be adaptable to mobile and desktop devices. |                                                                                                                                        
-| **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="Captura de pantalla 2026-04-06 230207" src="https://github.com/user-attachments/assets/7b762289-e416-4a3e-9288-24e782272ed5" /> **Figure 13.** High-fidelity prototype of the statistics panel module. [View prototype](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=131-595&t=2C0icjl082I3c1Pv-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182)  |
+| **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="Captura de pantalla 2026-04-06 230207" src="https://github.com/user-attachments/assets/7b762289-e416-4a3e-9288-24e782272ed5" /> **Figure 13.** High-fidelity prototype of the statistics panel module.  |
 | Dependencies | Database with information about visits, favorites, ratings and comments. |
 | | Authentication and role control system (operator). |
 | | Relationship between operator and their ecotourism sites. |
+| Responsible |  Cristian Monsalve / Jackeline Giraldo |
 
 | Criteria | Review |
 |----------|----------|
@@ -313,11 +327,12 @@
 |                            | - The section must be visible on the main page or collection. |
 |                            | - The interface must adapt to mobile and desktop devices. |
 |                            | - If the user has no preferences configured, the system must show general recommendations. |                                                                                                                                    
-| **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/73776415-7cd9-45fd-8cd3-52158b3c0d2f"/> **Figure 14.** High-fidelity prototype of the recommendations section module. [View prototype](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=150-2&t=fCommxHFkBhbiRLp-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182)  |
+| **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/73776415-7cd9-45fd-8cd3-52158b3c0d2f"/> **Figure 14.** High-fidelity prototype of the recommendations section module. |
 | Dependencies | System authentication. |
 | | User preferences module. |
 | | Ecotourism sites database. |
 | | Recommendation logic. |
+| Responsible |  Cristian Monsalve / Jackeline Giraldo |
 
 | Criteria    | Review  |
 |-------------|----------------------------------------------------------------|
@@ -340,10 +355,11 @@
 |                             | - The user must be able to delete their account. |
 |                             | - Access must be restricted to authenticated users only. |
 |                             | - The interface must adapt to mobile and desktop devices. |
-| **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/7cfdfd71-e0b1-4a6e-8044-fe1219d8635b" /> **Figure 15.** High-fidelity prototype of the user profile module. [View prototype](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=151-636&t=JqRGgp6Ciqsxe0Si-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182) |
+| **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/7cfdfd71-e0b1-4a6e-8044-fe1219d8635b" /> **Figure 15.** High-fidelity prototype of the user profile module. |
 | Dependencies  | User authentication system. |
 |               | User database. |
 |               | Account management module. |
+| Responsible |  Cristian Monsalve / Jackeline Giraldo |
 
 | Criterio | Revisión |
 |----------|----------|
@@ -365,10 +381,11 @@
 |                            | - The administrator must be able to visualize the number of active events. |
 |                            | - Data must be displayed clearly in the administration panel. |
 |                            | - Information must be dynamically updated. |
-| **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/209a98c1-dd3a-400f-9a39-b2d90913d64c" /> **Figure 16.** High-fidelity prototype of the admin dashboard with system indicators. [View prototype](https://www.figma.com/proto/CRyZs4OgpULjpbNiss1KrC/Conexion-EcoRisaralda?node-id=80-561&t=JQvzLOKocwHflCYV-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=25%3A182) |
+| **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/209a98c1-dd3a-400f-9a39-b2d90913d64c" /> **Figure 16.** High-fidelity prototype of the admin dashboard with system indicators. |
 | Dependencies | Database with users, sites and events. |
 |              | Authentication and role system (admin). |
 |              | Data query logic. |
+| Responsible |  Cristian Monsalve / Jackeline Giraldo |
 
 | Criteria | Review |
 |----------|----------|

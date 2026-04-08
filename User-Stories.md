@@ -257,7 +257,7 @@
 |                            |- As a user I want personalized notifications to be ordered by priority in the section where they are stored.|
 |                            |- As a user I want the option to mute or stop receiving notifications that are not of my interest.|                                                                                                                                         
 | **Detailed Ecotourism Site Information Prototype** | <img width="100%" alt="image" src="https://github.com/user-attachments/assets/57b58875-9119-403c-8bfb-b04533c52bdc" />**Figure 11.** High-fidelity prototype of the notifications module.  |
-| Responsible |  Cristian Monsalve / Jackeline Giraldo |
+| Responsible |  Cristian Acevedo/Cristian Monsalve |
 
 | Criteria    | Review  |
 |-------------|----------------------------------------------------------------|

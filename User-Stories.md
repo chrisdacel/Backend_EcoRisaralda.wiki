@@ -10,7 +10,7 @@
 | [HU008](#hu008) | Save favorite sites | As a registered tourist, I want to save my favorite ecotourism sites in a list to easily access them later. |Cristian Acevedo/Cristian Monsalve|
 | [HU009](#hu009) | Ecotourism site management | As a tour operator, I want to register and manage the ecotourism sites I administer to promote them within the platform. |Cristian Acevedo/Cristian Monsalve|
 | [HU010](#hu010) | Ecotourism event publishing | As a tour operator, I want to publish events and special activities related to ecotourism sites to attract more visitors. |Cristian Acevedo/Cristian Monsalve|
-| [HU011](#hu011) | Personalized notifications | As a registered user, I want to receive notifications about new sites, events, or promotions to stay informed.| Cristian Monsalve/Jackeline Giraldo|
+| [HU011](#hu011) | Personalized notifications | As a registered user, I want to receive notifications about new sites, events, or promotions to stay informed.| Cristian Acevedo/Cristian Monsalve |
 | [HU012](#hu012) | Cross-platform (Web and Mobile) | As a user, I want to access information from both the website and the mobile app for greater convenience and availability.| Cristian Monsalve/Jackeline Giraldo|
 | [HU013](#hu013) | Operator statistics dashboard | As a tour operator, I want to view statistics of my sites (visits, favorites, average ratings, and recent comments) to analyze performance and improve management.| Cristian Monsalve/Jackeline Giraldo|
 | [HU014](#hu014) | Recommendation section | As a user, I want to view recommendations of ecotourism sites based on my preferences to discover places aligned with my interests. |Cristian Monsalve/Jackeline Giraldo|

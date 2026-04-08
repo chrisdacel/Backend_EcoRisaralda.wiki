@@ -30,7 +30,7 @@ The API implements token-based authentication using the `auth:sanctum` middlewar
 | GET    | /users/{id}    | Retrieves a specific user     | Yes            |
 | POST   | /users         | Creates a new user            | Yes            |
 | PUT    | /users/{id}    | Retrieves a specific user     | Yes            |
-| DELETE | /users/{id}    | delete a specific user        | Yes            |
+| DELETE | /users/{id}    | Delete a specific user        | Yes            |
 
 ---
 

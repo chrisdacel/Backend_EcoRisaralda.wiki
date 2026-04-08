@@ -28,7 +28,3 @@ We appreciate contributions to this project! If you would like to collaborate, p
 We will review your PR as soon as possible. Thank you for your contribution!
 
 
-
-# Branches and Workflow
-# Contribution Guide
-# Commit Format
